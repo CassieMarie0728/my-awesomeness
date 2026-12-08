@@ -79,6 +79,7 @@ A collection of awesome things.
 - [1999AZZAR/Windows-Script-Collection](https://github.com/1999AZZAR/Windows-Script-Collection) - This repository contains a collection of Windows scripts designed to enhance various aspects of your Windows machine. Each script serves a specific purpose and is accompanied by a README file with instructions on how to use it.
 - [LukeAz/apk-mod-toolkit](https://github.com/LukeAz/apk-mod-toolkit) - Manual toolkit for reversing and modding android apk
 - [imluri/apktoolkit](https://github.com/imluri/apktoolkit) - APK toolkit to mod apps easier
+- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
 
 ## C
 
@@ -992,6 +993,7 @@ A collection of awesome things.
 - [Doctave/doctave](https://github.com/Doctave/doctave) - A batteries-included developer documentation site generator
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [Its-Just-Nans/apksig](https://github.com/Its-Just-Nans/apksig) - Decoding the APK Signing Block
+- [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference
 - [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) - Turn your Telegram account into an unlimited, secure cloud storage drive. An Open-source desktop app built with Tauri, Rust, and React.
 - [iamsanmith/MetaSort](https://github.com/iamsanmith/MetaSort) - 📸 Smart Google Photos organizer! Clean files, extract dates, embed metadata, sort by date, generate reports. Supports 50+ formats including RAW.
 - [kpcyrd/sn0int](https://github.com/kpcyrd/sn0int) - Semi-automatic OSINT framework and package manager
@@ -1147,7 +1149,6 @@ A collection of awesome things.
 - [MicrosoftDocs/mslearn-staticwebapp](https://github.com/MicrosoftDocs/mslearn-staticwebapp) - Static Web App template repository
 - [Mikael-R/readme-template-generator](https://github.com/Mikael-R/readme-template-generator) - 📜 A readme template generator for your repositories
 - [NK2552003/Iconoodle](https://github.com/NK2552003/Iconoodle) - Iconoodle is a small Next.js + TypeScript site and icon library of hand-drawn SVG doodles, illustrations, and icon packs. Use them directly in projects, download individual SVGs or bulk-export packs.
-- [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference
 - [NeuZhou/repo2skill](https://github.com/NeuZhou/repo2skill) - Convert any GitHub repo into an OpenClaw skill. One command.
 - [Ninkuk/sift](https://github.com/Ninkuk/sift) - Free, open-source desktop tool for cleaning up duplicates in Google Photos Takeout exports. Built with Tauri + React.
 - [OpenClawAndroid/openclaw-android-assistant](https://github.com/OpenClawAndroid/openclaw-android-assistant) - 🦞 AnyClaw — OpenClaw + Codex + Claude Code on Android. Three AI agents in one APK. Claw Code / OpenClaude running in full Linux. No root. No server. No PC.
