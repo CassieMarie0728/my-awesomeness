@@ -406,7 +406,6 @@ A collection of awesome things.
 - [11ty/buildawesome](https://github.com/11ty/buildawesome) - A simpler site generator. Transforms a directory of templates (of varying types) into HTML.
 - [11ty/docs](https://github.com/11ty/docs) - Documentation site for the Build Awesome (Eleventy) static site generator.
 - [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) - Acode - powerful text/code editor for android/ios
-- [AppFlowy-IO/AppFlowy-Website](https://github.com/AppFlowy-IO/AppFlowy-Website) - AppFlowy is an open-source alternative to Notion. You are in charge of your data and customizations. Built with Flutter and Rust.
 - [Axorax/awesome-free-apps](https://github.com/Axorax/awesome-free-apps) - Curated list of the best free apps for PC and mobile
 - [BenDol/GithubWikiTemplate](https://github.com/BenDol/GithubWikiTemplate) - 
 - [Capgemini/template-github-copilot](https://github.com/Capgemini/template-github-copilot) - A template repository with GitHub Copilot default configurations
@@ -563,7 +562,7 @@ A collection of awesome things.
 - [BinTianqi/OwnDroid](https://github.com/BinTianqi/OwnDroid) - 使用安卓Device owner特权管理你的设备。Use Android Device owner privilege to manage your device.
 - [Cocolalilal/LastChat](https://github.com/Cocolalilal/LastChat) - A Fork of Rikkahub with an overhauled UI and feature additions
 - [EasySpotApp/EasySpot](https://github.com/EasySpotApp/EasySpot) - An Android app that allows you to turn on your hotspot remotely via Bluetooth - think Apple Continuity, but for everyone!
-- [FaceOnLive/ID-Card-Passport-Recognition-SDK-Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) - ID card, passport and driver license recognition for Android: OCR, MRZ reading and ID document liveness detection. On-premise / on-device, fully offline. FaceOnLive.
+- [FaceOnLive/ID-Card-Passport-Recognition-SDK-Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) - FaceOnLive ID Card & Passport Recognition SDK for Android: on-device OCR, MRZ reading, driver license scanning and ID document liveness. Offline AAR, no cloud. eKYC and identity verification.
 - [FliegendeWurst/TriliumDroid](https://github.com/FliegendeWurst/TriliumDroid) - Android client for Trilium Notes
 - [HaythemMejerbi/Blogfy](https://github.com/HaythemMejerbi/Blogfy) - 📷 Blog taking application utilizing Ktor REST-API and following modern practices: Kotlin, Coroutines, Flows, Channels, Room, Work Manager, Navigation Component, MVI, Clean Architecture, Modularization, Dagger Hilt, Tests...
 - [NeoApplications/Neo-Store](https://github.com/NeoApplications/Neo-Store) - An F-Droid client with modern UI and an arsenal of extra features.
@@ -937,7 +936,7 @@ A collection of awesome things.
 - [r3nt0n/bopscrk](https://github.com/r3nt0n/bopscrk) - Generate smart and powerful wordlists
 - [raspberrypi/documentation](https://github.com/raspberrypi/documentation) - The official documentation for Raspberry Pi computers and microcontrollers
 - [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) - Android device control for hermes-agent — bridge app + Python toolset
-- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.
+- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rolan-r-n-r/Sortify](https://github.com/rolan-r-n-r/Sortify) - Sortify helps you automatically organize your files with easy-to-use commands. Clean up cluttered folders by sorting files based on type, — all in just a few clicks.
 - [sadatt123/repo-digest](https://github.com/sadatt123/repo-digest) - 📦 Transform any code repository into an AI-ready text bundle, enhancing analytics and enabling smarter code reviews and documentation.
 - [sagearbor/repo-to-video](https://github.com/sagearbor/repo-to-video) - An autonomous system that generates professional video tutorials from GitHub repositories containing a web frontend. The system analyzes the repository, generates an action plan, records segmented video demonstrations, synthesizes voice narration, and assembles a polished final video - all using free, local-first, open-source tools.
