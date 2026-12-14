@@ -79,8 +79,11 @@ A collection of awesome things.
 
 - [1999AZZAR/Windows-Script-Collection](https://github.com/1999AZZAR/Windows-Script-Collection) - This repository contains a collection of Windows scripts designed to enhance various aspects of your Windows machine. Each script serves a specific purpose and is accompanied by a README file with instructions on how to use it.
 - [LukeAz/apk-mod-toolkit](https://github.com/LukeAz/apk-mod-toolkit) - Manual toolkit for reversing and modding android apk
+- [Mohabdo21/Windows-Repair-Tool](https://github.com/Mohabdo21/Windows-Repair-Tool) - Interactive Windows system repair and maintenance tool providing automated diagnostics, file system checks, and Windows Update troubleshooting through a user-friendly command-line interface.
 - [imluri/apktoolkit](https://github.com/imluri/apktoolkit) - APK toolkit to mod apps easier
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
+- [prashant64bit/Temp-Cleaner](https://github.com/prashant64bit/Temp-Cleaner) - 🧹 Simple Windows Cleaner - Removes temp files, caches, DNS, Windows Update junk, and Useless Windows Files.
+- [wureset-tools/script-wureset](https://github.com/wureset-tools/script-wureset) - This script reset the Windows Update Components.
 
 ## C
 
@@ -122,6 +125,7 @@ A collection of awesome things.
 - [microsoft/PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) - This is a repository for Microsoft Power Automate, Power Apps, and Azure Logic Apps connectors
 - [microsoft/mcp](https://github.com/microsoft/mcp) - Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
 - [ptedeschi/NFT.net](https://github.com/ptedeschi/NFT.net) - An engine developed with .NET Core to generate NFT's through a graphical interface. Simple as that, in the best Grab & Go style.
+- [wbgcoding/UltimateUpdater](https://github.com/wbgcoding/UltimateUpdater) - Lists updates from winget, Windows Update, drivers, the Microsoft Store, package managers and game launchers in one table and installs the ones you pick. Includes a disk cleanup tool.
 - [webmaster442/BookGen](https://github.com/webmaster442/BookGen) - A C# book generator, similar to GitBook, but better
 - [webprofusion/certify](https://github.com/webprofusion/certify) - Professional ACME Client for Windows (and now cross-platform via Certify Management Hub). Certificate Management UI, powered by Let's Encrypt and compatible with all ACME v2 CAs. Used by over 150,000 organisations. Download from certifytheweb.com
 - [win-acme/win-acme](https://github.com/win-acme/win-acme) - Automate SSL/TLS certificates on Windows with ease
@@ -714,8 +718,11 @@ A collection of awesome things.
 
 - [CameliaD/File-Organizer](https://github.com/CameliaD/File-Organizer) - This Git repository contains a PowerShell script with a user-friendly interface to automatically organize cluttered files into folders by year and month. Ideal for individuals who struggle with file organization, the tool frees up time and simplifies finding and accessing files. 
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.
+- [ShivamXD6/Optimize-Windows](https://github.com/ShivamXD6/Optimize-Windows) - This repository contains an Answer File and Scripts designed to optimize and streamline your Windows installation, making it perfect for gaming, power users, and even low-end laptops or PCs. 🎮💻
 - [Sterh20/note-taking-templates](https://github.com/Sterh20/note-taking-templates) - A repo for original note-taking templates, notebook covers for E-Ink readers, and a grid generator made in Figma
+- [bivlked/WinClean](https://github.com/bivlked/WinClean) - Ultimate Windows 11 maintenance script - automated updates, cleanup, and optimization in one command
 - [esoltys/Repo-Documenter](https://github.com/esoltys/Repo-Documenter) - Repo-Documenter is a PowerShell script that generates comprehensive documentation for a repository, including a tree view of the repository structure and the contents of specified files. The aggregated file is useful for code review, documentation, or use by an AI assistant.
+- [paulmann/Windows-11-25H2-Update-Script](https://github.com/paulmann/Windows-11-25H2-Update-Script) - Enables Windows 11 25H2 on 24H2 machines with the official enablement package (KB5054156): architecture detection, signature validation, BITS fallback, retries, logging and controlled reboot.
 - [shishir0x/GoogleUnlimited](https://github.com/shishir0x/GoogleUnlimited) - Unlimited Google Photos auto-sync on Windows with Pixel original quality spoofing,native, portable, and zero-quota.
 
 ## Processing
@@ -1384,6 +1391,7 @@ A collection of awesome things.
 - [ankane/awesome-legal](https://github.com/ankane/awesome-legal) - Awesome free legal documents for companies
 - [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) - Awesome MCP Servers - A curated list of Model Context Protocol servers
 - [appwrite/skills](https://github.com/appwrite/skills) - 
+- [arisvardakas/Fixyfier](https://github.com/arisvardakas/Fixyfier) - A fast, technician‑grade Windows repair tool with zero bloat, no placebo tweaks, and only tasks that solve real problems.
 - [aviaryan/awesome-no-login-web-apps](https://github.com/aviaryan/awesome-no-login-web-apps) - 🚀 Awesome (free) web apps that work without login
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 - [awesomedata/awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) - A topic-centric list of HQ open datasets.
