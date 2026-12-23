@@ -157,7 +157,7 @@ A collection of awesome things.
 - [microsoft/WSL](https://github.com/microsoft/WSL) - Windows Subsystem for Linux
 - [microsoft/terminal](https://github.com/microsoft/terminal) - The new Windows Terminal and the original Windows console host, all in the same place!
 - [opencv/opencv](https://github.com/opencv/opencv) - Open Source Computer Vision Library
-- [vaibhavpandeyvpz/apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) - Open-source, cross platform Qt6 based IDE for reverse-engineering Android application packages.
+- [vaibhavpandeyvpz/apkstudio](https://github.com/vaibhavpandeyvpz/apkstudio) - APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps.
 
 ## CMake
 
@@ -279,7 +279,6 @@ A collection of awesome things.
 - [AbirHasan2005/ShellPhish](https://github.com/AbirHasan2005/ShellPhish) - Modded version of shellphish. Mod Features are Colourized Text, Animations, In built setup for Termux, Extra features, More improvements, Bugs cleared, Fixed URL not showing.
 - [AuraFriday/mcp-link](https://github.com/AuraFriday/mcp-link) - Let AI agents like ChatGPT & Claude use real-world local/remote tools you approve via browser extension + optional MCP server
 - [Borg-Creative-Studios/bcs-author-web](https://github.com/Borg-Creative-Studios/bcs-author-web) - BCS Author web is a new, browser based writing app that is free for anyone!
-- [CassieMarie0728/cassie-marie](https://github.com/CassieMarie0728/cassie-marie) - Home of THE AFTERMATH DIARIES
 - [Cyber-Anonymous/Dark-Phish](https://github.com/Cyber-Anonymous/Dark-Phish) - A Powerful Phishing Tool with 50+ phishing templates. For more about Dark-Phish tool please visit the website.
 - [Devil-Tigers/CamHack](https://github.com/Devil-Tigers/CamHack) - Best Front Camera Hacking Tool very Fast and easy hack Front Camera by sending a LINK 
 - [Drassil/git-wiki-skeleton](https://github.com/Drassil/git-wiki-skeleton) - This is a skeleton repository that can be used as a template to bootstrap your wiki using "remote_theme" config
@@ -771,7 +770,7 @@ A collection of awesome things.
 - [DedSecInside/TorBot](https://github.com/DedSecInside/TorBot) - Dark Web OSINT Tool
 - [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages!
 - [EliaTolin/docs-to-book-skills](https://github.com/EliaTolin/docs-to-book-skills) - Your docs to books with Claude Code
-- [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) - Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.
+- [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) - Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.
 - [EwingYangs/awesome-open-gpt](https://github.com/EwingYangs/awesome-open-gpt) - Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥
 - [FSoft-AI4Code/CodeWiki](https://github.com/FSoft-AI4Code/CodeWiki) - [ACL 2026] Open-source framework for holistic, structured repository-level documentation across multilingual codebases
 - [Frankenmint/PKGenerator_Checker](https://github.com/Frankenmint/PKGenerator_Checker) - Generate Bitcoin Private Keys and check them against blockexplorer.com
@@ -1036,7 +1035,7 @@ A collection of awesome things.
 - [r-Techsupport/hyde](https://github.com/r-Techsupport/hyde) - A web editor and CMS for Jekyll/git static sites.
 - [rust-lang/mdBook](https://github.com/rust-lang/mdBook) - Create book from markdown files. Like Gitbook but implemented in Rust
 - [shadijhade/glint](https://github.com/shadijhade/glint) - A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.
-- [sizwinz/FolderPainter](https://github.com/sizwinz/FolderPainter) - Free, open-source Windows folder customization studio with 8,000+ offline icons, a layered icon designer, custom colors, personal collections, batch painting, Explorer integration, and portable mode.
+- [sizwinz/FolderPainter](https://github.com/sizwinz/FolderPainter) - Free, open-source FolderIco alternative for Windows 10/11. Customize folders with colors, gradients, 8,000+ offline symbols, a layered icon designer, batch editing, and Explorer integration. Built natively with Rust and GPUI.
 - [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs) - Turn code into clarity. Generate accurate technical docs and AI-ready context in minutes—perfectly structured for human teams and intelligent agents.
 - [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [tyrchen/codebank](https://github.com/tyrchen/codebank) - A powerful code documentation generator that creates structured markdown documentation from your codebase. Supports multiple languages including Rust, Python, TypeScript, and C with intelligent parsing and formatting. Features test code filtering, summary generation, and customizable documentation strategies.
