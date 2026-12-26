@@ -84,7 +84,7 @@ A collection of awesome things.
 - [imluri/apktoolkit](https://github.com/imluri/apktoolkit) - APK toolkit to mod apps easier
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) - Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
 - [prashant64bit/Temp-Cleaner](https://github.com/prashant64bit/Temp-Cleaner) - 🧹 Simple Windows Cleaner - Removes temp files, caches, DNS, Windows Update junk, and Useless Windows Files.
-- [schmdtt/Ultra-Restore-WindowsUpdate](https://github.com/schmdtt/Ultra-Restore-WindowsUpdate) - One-click .bat to restore a missing, broken or disabled Windows Update on Windows 10/11
+- [schmdtt/Ultra-Restore-WindowsUpdate](https://github.com/schmdtt/Ultra-Restore-WindowsUpdate) - Восстановление Центра обновления Windows 10 и 11 после отключения служб или изменения политик. / Repair Windows Update on Windows 10 and 11 after service or policy changes.
 - [vacpp/windows11](https://github.com/vacpp/windows11) - 🪐 All-in-one Windows 10 & 11 optimization toolkit. 192 features, one batch file.
 - [wureset-tools/script-wureset](https://github.com/wureset-tools/script-wureset) - This script reset the Windows Update Components.
 
@@ -520,6 +520,7 @@ A collection of awesome things.
 - [magento/pwa-studio](https://github.com/magento/pwa-studio) - 🛠Development tools to build, optimize and deploy Progressive Web Applications for Magento 2.
 - [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) - A collaborative list of public APIs for developers
 - [mattdiamond/fuckitjs](https://github.com/mattdiamond/fuckitjs) - The Original Javascript Error Steamroller
+- [mdo/github-buttons](https://github.com/mdo/github-buttons) - Showcase the success of any GitHub repo or user with these simple, static buttons with dynamic counts.
 - [metapolator/metapolator](https://github.com/metapolator/metapolator) - Design fonts and font families faster
 - [michaelliao/gitsite](https://github.com/michaelliao/gitsite) - Generate web site from git repo.
 - [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) - List of Permanent Free LLM APIs  (API Keys)
@@ -1181,6 +1182,7 @@ A collection of awesome things.
 - [LasCC/HackTools](https://github.com/LasCC/HackTools) - The all-in-one browser extension for offensive security professionals 🛠
 - [Laso37/clawbot](https://github.com/Laso37/clawbot) - Production-ready, self-hosted AI assistant — OpenClaw on Docker Compose with auto-HTTPS, authentication, token optimization, and full VPS hardening.
 - [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) - A self-hosted open source photo management service. 
+- [MichaelCurrin/badge-generator](https://github.com/MichaelCurrin/badge-generator) - Magically generate Markdown badges for your docs 🛡️ 🦡 🧙
 - [Michaelliv/psst](https://github.com/Michaelliv/psst) - 🤫 AI-native secrets manager. Agents use secrets without seeing them.
 - [MicrosoftDocs/mslearn-staticwebapp](https://github.com/MicrosoftDocs/mslearn-staticwebapp) - Static Web App template repository
 - [Miftahul-Islam-Efaz/Type-Archive](https://github.com/Miftahul-Islam-Efaz/Type-Archive) - Free font library and specimen tool. Save fonts from anywhere — upload files or paste a stylesheet link — with live editable previews, categories, pairing and one-command install. Built with Next.js, Supabase and Vercel.
