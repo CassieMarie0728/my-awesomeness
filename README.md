@@ -49,7 +49,6 @@ A collection of awesome things.
 - [SVG](#svg)
 - [Shell](#shell)
 - [Smali](#smali)
-- [Svelte](#svelte)
 - [Swift](#swift)
 - [TeX](#tex)
 - [TypeScript](#typescript)
@@ -689,7 +688,7 @@ A collection of awesome things.
 - [ProfessionalWiki/mediawiki-bugzilla](https://github.com/ProfessionalWiki/mediawiki-bugzilla) - A MediaWiki extension that provides read-only access to the Bugzilla REST API
 - [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) - Your web application for managing personal data.
 - [WordPress/php-toolkit](https://github.com/WordPress/php-toolkit) - Standalone, dependency-free PHP libraries for WordPress and PHP projects — XML, ZIP, Git, HTTP, Markdown, Filesystem, and more.
-- [ad-aures/castopod](https://github.com/ad-aures/castopod) - Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience. Synchronized read-only mirror of https://code.castopod.org/adaures/castopod 
+- [ad-aures/castopod](https://github.com/ad-aures/castopod) - Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience. SYNCHRONIZED READ-ONLY MIRROR OF https://codeberg.org/adaures/castopod
 - [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) - Anonymous email forwarding
 - [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) - SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 - [discourse/wp-discourse](https://github.com/discourse/wp-discourse) - WordPress plugin that lets you use Discourse as the community engine for a WordPress blog
@@ -1134,14 +1133,10 @@ A collection of awesome things.
 - [XploitWizer-Community/XploitSPY](https://github.com/XploitWizer-Community/XploitSPY) - XploitSPY is an Android Monitoring Tool 
 - [vishwesh007/HSPatcher](https://github.com/vishwesh007/HSPatcher) - One-click universal Android APK patcher with Frida gadget injection, SSL bypass, signature bypass, device spoofing, and in-app debug tools
 
-## Svelte
-
-- [wikibonsai/wikibonsai](https://github.com/wikibonsai/wikibonsai) - Context as a structured knowledge layer in plain text.
-
 ## Swift
 
 - [Sentient-OS-Labs/sentient-os](https://github.com/Sentient-OS-Labs/sentient-os) - An on-device LLM understands your entire life, then proactively offers to get your work done through computer use.
-- [ayush5harma/google-photos-backup](https://github.com/ayush5harma/google-photos-backup) - Native Google Photos backup for macOS, Windows and Android, with a currently working unlimited original-quality mode via gpmc. Unofficial; future availability is not guaranteed.
+- [ayush5harma/google-photos-backup](https://github.com/ayush5harma/google-photos-backup) - Native Google Photos backup for macOS, Windows, Android and iOS, with a currently working unlimited original-quality mode via gpmc. Unofficial; future availability is not guaranteed.
 - [ciscoriordan/storescreens-cli](https://github.com/ciscoriordan/storescreens-cli) - XCUITest screenshot orchestration for iOS and macOS. Simulator setup and raw screenshot collection; Koubou renders and ASC CLI uploads.
 
 ## TeX
@@ -1335,6 +1330,7 @@ A collection of awesome things.
 - [twibiral/obsidian-execute-code](https://github.com/twibiral/obsidian-execute-code) - Obsidian Plugin to execute code in a note.
 - [ultralytics/openapi](https://github.com/ultralytics/openapi) - Generate interactive API documentation and typed Python SDKs from any OpenAPI specification
 - [unwarkz/n8n-mobile](https://github.com/unwarkz/n8n-mobile) - Mobile webapp for n8n flows
+- [wikibonsai/wikibonsai](https://github.com/wikibonsai/wikibonsai) - Context as a structured knowledge layer in plain text.
 - [write34-com/write34](https://github.com/write34-com/write34) - Share and explore NovelAI prompts 
 - [xiangsx/gpt4free-ts](https://github.com/xiangsx/gpt4free-ts) - Providing a free OpenAI GPT-4 API !   This is a replication project for the typescript version of xtekky/gpt4free
 - [zhitongblog/solomd](https://github.com/zhitongblog/solomd) - Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.
