@@ -172,7 +172,6 @@ A collection of awesome things.
 - [assetnote/wordlists](https://github.com/assetnote/wordlists) - Automated & Manual Wordlists provided by Assetnote
 - [creativecommons/chooser](https://github.com/creativecommons/chooser) - The new and improved CC license selection tool.
 - [dunovank/jupyter-themes](https://github.com/dunovank/jupyter-themes) - Custom Jupyter Notebook Themes
-- [fontsource/font-files](https://github.com/fontsource/font-files) - 2000+ open-source fonts bundled into neat packages.
 - [iainc/iA-Writer-Templates](https://github.com/iainc/iA-Writer-Templates) - Preview, create PDFs, and print documents in your own style with templates in iA Writer.
 - [kepano/obsidian-minimal](https://github.com/kepano/obsidian-minimal) - A distraction-free and highly customizable theme for Obsidian.
 - [kmaasrud/awesome-obsidian](https://github.com/kmaasrud/awesome-obsidian) - 🕶️ Awesome stuff for Obsidian
@@ -318,6 +317,7 @@ A collection of awesome things.
 - [ksjpswaroop/AuthorsAssistant](https://github.com/ksjpswaroop/AuthorsAssistant) - AI-driven book writing with Scrivener look and feel and Turnitin-class originality tools
 - [logseq/marketplace](https://github.com/logseq/marketplace) - A centralized packages manager for Logseq marketplace plugins.
 - [maikeliu86-coder/story-vista](https://github.com/maikeliu86-coder/story-vista) - Codex skill for turning novels, scripts, and story worlds into interactive visual atlases.
+- [markusschanta/awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) - A curated list of awesome Jupyter projects, libraries and resources
 - [mattcone/markdown-guide](https://github.com/mattcone/markdown-guide) - The comprehensive Markdown reference guide.
 - [miziomon/awesome-wordpress](https://github.com/miziomon/awesome-wordpress) - A curated list of amazingly awesome WordPress resources, themes, plugins and shiny things. Inspired by awesome-php. 
 - [nicepkg/ai-workflow](https://github.com/nicepkg/ai-workflow) -   🚀 170+ pre-built skills for Claude Code, Cursor, Codex & 14+ AI tools. Stop re-teaching your AI the same things. One command → instant domain expertise. Marketing, SEO,   Trading, Video, PM workflows included.
@@ -474,7 +474,7 @@ A collection of awesome things.
 - [connertennery/Notion-to-Obsidian-Converter](https://github.com/connertennery/Notion-to-Obsidian-Converter) - Converts exported Notion notes to work with Obsidian.
 - [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list) - This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪
 - [craihub/clawgpt-app](https://github.com/craihub/clawgpt-app) - ClawGPT Android app - Mobile companion for OpenClaw
-- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
+- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [dd3v/snippets.ninja](https://github.com/dd3v/snippets.ninja) - Proof of concept. Code snippets manager for developers. PWA. 
 - [docpress/docpress](https://github.com/docpress/docpress) - Documentation website generator
 - [eduardoboucas/static-api-generator](https://github.com/eduardoboucas/static-api-generator) - 🔧 Generate a static JSON API from a tree of directories and files
@@ -630,7 +630,7 @@ A collection of awesome things.
 - [zacharee/InstallWithOptions](https://github.com/zacharee/InstallWithOptions) - Simple-ish app using Shizuku to install APKs on-device with advanced options
 - [zacharee/Tweaker](https://github.com/zacharee/Tweaker) - 
 - [zhangzheyuanviolin-ship-it/pocket-lobster-android](https://github.com/zhangzheyuanviolin-ship-it/pocket-lobster-android) - Pocket Lobster for Android: Codex, Claude Code, OpenMinis and a phone UI agent with multi-agent collaboration, three terminals, shared browser, Shizuku and accessible mobile workflows.
-- [zimly/zimly-backup](https://github.com/zimly/zimly-backup) - Zimly is an eye-catching, open-source app designed for synchronizing your local media and documents with any S3-compatible storage solution — whether self-hosted using platforms like Minio or cloud-based like AWS S3.
+- [zimly/zimly-backup](https://github.com/zimly/zimly-backup) - Zimly is an eye-catching, open-source app designed for synchronizing your local media and documents with any S3-compatible storage solution — whether self-hosted using platforms like RustFS or cloud-based like AWS S3.
 
 ## Less
 
@@ -965,7 +965,7 @@ A collection of awesome things.
 - [r3nt0n/bopscrk](https://github.com/r3nt0n/bopscrk) - Generate smart and powerful wordlists
 - [raspberrypi/documentation](https://github.com/raspberrypi/documentation) - The official documentation for Raspberry Pi computers and microcontrollers
 - [raulvidis/hermes-android](https://github.com/raulvidis/hermes-android) - Android device control for hermes-agent — bridge app + Python toolset
-- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
+- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 - [rolan-r-n-r/Sortify](https://github.com/rolan-r-n-r/Sortify) - Sortify helps you automatically organize your files with easy-to-use commands. Clean up cluttered folders by sorting files based on type, — all in just a few clicks.
 - [sadatt123/repo-digest](https://github.com/sadatt123/repo-digest) - 📦 Transform any code repository into an AI-ready text bundle, enhancing analytics and enabling smarter code reviews and documentation.
 - [sagearbor/repo-to-video](https://github.com/sagearbor/repo-to-video) - An autonomous system that generates professional video tutorials from GitHub repositories containing a web frontend. The system analyzes the repository, generates an action plan, records segmented video demonstrations, synthesizes voice narration, and assembles a polished final video - all using free, local-first, open-source tools.
@@ -1019,11 +1019,11 @@ A collection of awesome things.
 
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw) - Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.
 - [AppFlowy-IO/AppFlowy-Cloud](https://github.com/AppFlowy-IO/AppFlowy-Cloud) - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
+- [DSA-Next/dsa-next](https://github.com/DSA-Next/dsa-next) - DSA Next installer with Google Play Store, background service, APK handler, WebDAV file sharing, and system repair.
 - [Doctave/doctave](https://github.com/Doctave/doctave) - A batteries-included developer documentation site generator
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [Its-Just-Nans/apksig](https://github.com/Its-Just-Nans/apksig) - Decoding the APK Signing Block
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference
-- [WSA-Next/wsa-next](https://github.com/WSA-Next/wsa-next) - One-click Windows Subsystem for Android installer with Google Play Store, background service, APK handler, WebDAV file sharing, and system repair — for Windows 10/11
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) - Turn your Telegram account into an unlimited, secure cloud storage drive. An Open-source desktop app built with Tauri, Rust, and React.
 - [deemoun/PulseAPK-Core](https://github.com/deemoun/PulseAPK-Core) - PulseAPK Core: Cross-Platform tool for working with APK files: Decompilation, Analysis, Building
@@ -1049,6 +1049,7 @@ A collection of awesome things.
 - [GoogleCloudPlatform/gcc-creative-studio](https://github.com/GoogleCloudPlatform/gcc-creative-studio) - Google Cloud Creative Studio is a comprehensive, all-in-one Generative AI Platform designed as a deployable solution for your own Google Cloud project. It serves as a powerful reference implementation and creative suite, showcasing the full spectrum of Google's state-of-the-art generative AI models on Vertex AI.
 - [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges) - The largest curated collection of markdown badges for your personal developer branding, profile, and projects.
 - [alertbox/bookworm](https://github.com/alertbox/bookworm) - A delightfully lightweight, mobile-first, and fluidly responsive Jekyll theme for books and creative writing that emphasizes content rather than aesthetic fluff.
+- [fontsource/font-files](https://github.com/fontsource/font-files) - 3000+ open-source fonts bundled into neat packages.
 
 ## SVG
 
@@ -1481,7 +1482,6 @@ A collection of awesome things.
 - [luciddreamer111/common-passwords](https://github.com/luciddreamer111/common-passwords) - This Git repository contains a .txt file with a collection of 40,000 words. Can be used for data analysis, registration blocks on websites, and more.
 - [lukecav/awesome-woocommerce](https://github.com/lukecav/awesome-woocommerce) - Plugins and code snippets to improve your WooCommerce store.
 - [manuscripts/book-starter](https://github.com/manuscripts/book-starter) - Book Quick Starter Kit - Write Your Own Book in Plain Text (with Markdown)
-- [markusschanta/awesome-jupyter](https://github.com/markusschanta/awesome-jupyter) - A curated list of awesome Jupyter projects, libraries and resources
 - [matthuisman/i.mjh.nz](https://github.com/matthuisman/i.mjh.nz) - Mirror of https://i.mjh.nz + issues / feature requests
 - [may215/awesome-termux-hacking](https://github.com/may215/awesome-termux-hacking) - ⚡️An awesome list of the best Termux hacking tools 
 - [ml-tooling/best-of-jupyter](https://github.com/ml-tooling/best-of-jupyter) - 🏆 A ranked list of awesome Jupyter Notebook, Hub and Lab projects (extensions, kernels, tools). Updated weekly.
