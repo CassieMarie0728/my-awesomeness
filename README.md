@@ -474,7 +474,6 @@ A collection of awesome things.
 - [connertennery/Notion-to-Obsidian-Converter](https://github.com/connertennery/Notion-to-Obsidian-Converter) - Converts exported Notion notes to work with Obsidian.
 - [cporter202/API-mega-list](https://github.com/cporter202/API-mega-list) - This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪
 - [craihub/clawgpt-app](https://github.com/craihub/clawgpt-app) - ClawGPT Android app - Mobile companion for OpenClaw
-- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [dd3v/snippets.ninja](https://github.com/dd3v/snippets.ninja) - Proof of concept. Code snippets manager for developers. PWA. 
 - [docpress/docpress](https://github.com/docpress/docpress) - Documentation website generator
 - [eduardoboucas/static-api-generator](https://github.com/eduardoboucas/static-api-generator) - 🔧 Generate a static JSON API from a tree of directories and files
@@ -513,7 +512,7 @@ A collection of awesome things.
 - [jupytercalpoly/jupyterlab-code-snippets](https://github.com/jupytercalpoly/jupyterlab-code-snippets) - Save, reuse, and share code snippets using JupyterLab Code Snippets!
 - [kefranabg/readme-md-generator](https://github.com/kefranabg/readme-md-generator) - 📄 CLI that generates beautiful README.md files
 - [kellyoconor/chatgpt-supabase-api](https://github.com/kellyoconor/chatgpt-supabase-api) - chatgpt-claude-mcp
-- [krystonschwarze/coolicons](https://github.com/krystonschwarze/coolicons) - Every icon for your next project. Free, wherever you build: 2,000+ icons in five styles with sharp, regular or round corners, for React, Vue, shadcn/ui and Figma.
+- [krystonschwarze/coolicons](https://github.com/krystonschwarze/coolicons) - Every icon for your next project. Free, wherever you build: 2,300+ icons in five styles with sharp, regular or round corners, for React, Vue, shadcn/ui and Figma.
 - [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework) - OSINT Framework
 - [magento/magento2-page-builder](https://github.com/magento/magento2-page-builder) - Magento2 PageBuilder
 - [magento/pwa-studio](https://github.com/magento/pwa-studio) - 🛠Development tools to build, optimize and deploy Progressive Web Applications for Magento 2.
@@ -862,6 +861,7 @@ A collection of awesome things.
 - [chr-peters/SwagbucksBot](https://github.com/chr-peters/SwagbucksBot) - 
 - [chrissimpkins/codeface](https://github.com/chrissimpkins/codeface) - Typefaces for source code beautification
 - [cicirello/generate-sitemap](https://github.com/cicirello/generate-sitemap) - Generate an XML sitemap for a GitHub Pages site using GitHub Actions
+- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [cyanheads/repo-map](https://github.com/cyanheads/repo-map) - Map a repository as a Markdown tree with LLM-written notes on each file.
 - [daluna-hub/username_search](https://github.com/daluna-hub/username_search) - Find any online profiles on an username.
 - [daprofiler/DaProfiler](https://github.com/daprofiler/DaProfiler) - DaProfiler is an OSINT tool allowing you to collect certain information about yourself in order to rectify by rgpd requests the traces you may have left on the net. DaProfiler is indeed able to recover: Addresses, Social media accounts, e-mail addresses, mobile / landline number, jobs.
@@ -1137,7 +1137,7 @@ A collection of awesome things.
 ## Swift
 
 - [Sentient-OS-Labs/sentient-os](https://github.com/Sentient-OS-Labs/sentient-os) - An on-device LLM understands your entire life, then proactively offers to get your work done through computer use.
-- [ayush5harma/google-photos-backup](https://github.com/ayush5harma/google-photos-backup) - Native Google Photos backup for macOS, Windows, Android and iOS, with a currently working unlimited original-quality mode via gpmc. Unofficial; future availability is not guaranteed.
+- [ayush5harma/google-photos-backup](https://github.com/ayush5harma/google-photos-backup) - Native Google Photos backup for macOS, Windows, Android and iOS: your photos at original quality, to one or several accounts, through gpmc. Unofficial; Google can change storage accounting at any time.
 - [ciscoriordan/storescreens-cli](https://github.com/ciscoriordan/storescreens-cli) - XCUITest screenshot orchestration for iOS and macOS. Simulator setup and raw screenshot collection; Koubou renders and ASC CLI uploads.
 
 ## TeX
